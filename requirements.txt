@@ -1,0 +1,9 @@
+matplotlib
+seaborn
+pandas
+numpy
+scikit-learn
+joblib
+flask
+statsmodels
+prometheus_client
